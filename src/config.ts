@@ -16,14 +16,14 @@ export const site = {
   googleReviewUrl: '',
   // Prices in naira: typical Lagos barber rates. Replace with your real prices.
   services: [
-    { name: 'Haircut', note: 'Clean cut with line-up', price: 2000 },
-    { name: 'Skin fade', note: 'Low, mid or high fade', price: 3000 },
-    { name: "Kids' cut", note: 'Ages 12 and under', price: 1500 },
-    { name: 'Beard trim', note: 'Shaped and lined', price: 1000 },
-    { name: 'Clean shave', note: 'Hot towel finish', price: 1000 },
-    { name: 'Haircut and beard', note: 'Full grooming combo', price: 3000 },
-    { name: 'Hair dye', note: 'Black or colour', price: 3000 },
-    { name: 'Hair wash', note: 'Wash and style', price: 1000 },
+    { name: 'Haircut', note: 'Clean cut with line-up', price: 1500 },
+    { name: 'Skin fade', note: 'Low, mid or high fade', price: 1500 },
+    { name: "Kids' cut", note: 'Ages 12 and under', price:  1000},
+    { name: 'Beard trim', note: 'Shaped and lined', price: 1500 },
+    { name: 'Clean shave', note: 'Hot towel finish', price: 2000 },
+    { name: 'Haircut and beard', note: 'Full grooming combo', price: 5000 },
+    { name: 'Hair dye', note: 'Black or colour', price:  3000},
+    { name: 'Hair wash', note: 'Wash and style', price: 3000 },
   ],
   // Add approved customer reviews here. Leave empty until you have real ones.
   reviews: [] as Review[],

@@ -3,7 +3,7 @@
 React + Vite + Tailwind (TypeScript). Single page, no backend. Bookings and reviews open in WhatsApp.
 
 ## Run locally
-    npm install
+ ol icon   npm install
     npm run dev        # http://localhost:5173
     npm run build      # outputs to dist/
 

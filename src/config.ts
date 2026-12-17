@@ -21,7 +21,7 @@ export const site = {
     { name: "Kids' cut", note: 'Ages 12 and under', price:  1000},
     { name: 'Beard trim', note: 'Shaped and lined', price: 1500 },
     { name: 'Clean shave', note: 'Hot towel finish', price: 2000 },
-    { name: 'Haircut and beard', note: 'Full grooming combo', price: 5000 },
+    { name: 'Haircut and beard', note: 'Full grooming combo', price: 4000 },
     { name: 'Hair dye', note: 'Black or colour', price:  3000},
     { name: 'Hair wash', note: 'Wash and style', price: 3000 },
   ],

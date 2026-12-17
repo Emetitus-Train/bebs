@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+  body { @apply bg-white font-sans text-ink antialiased; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-royal; }
+}
+/* Barber-pole stripes: the one signature motif of the site */
+.pole {
+  background: repeating-linear-gradient(-45deg, #1646D8 0 12px, #fff 12px 24px);
+  animation: spin 3s linear infinite;
+}
+@keyframes spin { to { background-position-x: 33.94px; } }
+@media (prefers-reduced-motion: reduce) { .pole { animation: none; } html { scroll-behavior: auto; } }
